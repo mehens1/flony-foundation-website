@@ -23,7 +23,7 @@ class AppServiceProvider extends ServiceProvider
      */
     public function boot(): void
     {
-        View::composer(['layouts.app', 'layouts.header', 'layouts.footer', 'contact'], function ($view): void {
+        View::composer(['layouts.app', 'layouts.header', 'layouts.footer', 'about', 'contact'], function ($view): void {
             static $loaded = false;
             static $companyInformation = null;
 

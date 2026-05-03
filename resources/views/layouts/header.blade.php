@@ -21,6 +21,9 @@
                                     <li class="navbar__item nav-fade">
                                         <a href="/">Home</a>
                                     </li>
+                                    <li class="navbar__item nav-fade">
+                                        <a href="{{ route('about') }}">About Us</a>
+                                    </li>
                                     {{-- <li class="navbar__item navbar__item--has-children nav-fade">
                                         <a href="#" aria-label="dropdown menu" class="navbar__dropdown-label dropdown-label-alter">Causes</a>
                                         <ul class="navbar__sub-menu">

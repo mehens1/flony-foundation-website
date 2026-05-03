@@ -76,7 +76,7 @@
                     </div>
                     <div class="footer-two__widget-content">
                         <ul>
-                            <li><a href="about"><i class="fa-solid fa-arrow-right"></i>About Us</a>
+                            <li><a href="{{ route('about') }}"><i class="fa-solid fa-arrow-right"></i>About Us</a>
                             </li>
                             <li><a href="blog"><i class="fa-solid fa-arrow-right"></i>Our
                             News</a>

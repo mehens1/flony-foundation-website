@@ -18,5 +18,7 @@ Route::get('/', function () {
     return view('home');
 })->name('home');
 
+Route::view('/about', 'about')->name('about');
+
 Route::get('/contact', [ContactPageController::class, 'index'])->name('contact');
 Route::post('/contact', [ContactPageController::class, 'store'])->name('contact.store');
