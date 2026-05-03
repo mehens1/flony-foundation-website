@@ -3,6 +3,8 @@
     $layoutEmail = $layoutCompanyInformation?->email ?: 'info@flonyfoundation.org';
     $layoutPhone = $layoutCompanyInformation?->phone;
     $layoutPhoneHref = $layoutPhone ? preg_replace('/[^\d+]/', '', $layoutPhone) : null;
+    $layoutPhone = $layoutCompanyInformation?->phone;
+    
     $layoutSocialLinks = array_filter([
         ['url' => $layoutCompanyInformation?->facebook_url, 'label' => 'facebook', 'icon' => 'fa-facebook-f'],
         ['url' => $layoutCompanyInformation?->instagram_url, 'label' => 'instagram', 'icon' => 'fa-instagram'],
@@ -24,12 +26,19 @@
     <!-- #favicon -->
     <link rel="shortcut icon" href="{{asset('assets/images/logo.png')}}" type="image/x-icon">
     <link rel="icon" href="{{asset('assets/images/logo.png')}}" type="image/x-icon">
-    <!-- #title -->
-    <title>Flony Foundation | Women and Youth Empowerment in Nigeria</title>
-    <!-- #keywords -->
-    <meta name="keywords" content="charity, nonprofit, fundraising, donation, html, bootstrap, scss">
+
+    <title>
+        @hasSection('title')
+            @yield('title') :: Flony Foundation | Women and Youth Empowerment in Nigeria
+        @else
+            Flony Foundation | Women and Youth Empowerment in Nigeria
+        @endif
+    </title>
+
+
+    <meta name="keywords" content="charity, nonprofit, flony, donation, farida, farida jauro, foundation, arewa empowerment">
     <!-- #description -->
-    <meta name="description" content="Nonprofit NGO Fundraising HTML5 Template">
+    <meta name="description" content="Free Light of Nigerian Youth Foundation (FLONY) is a Non-governmental and Nonprofit Organization which was founded on the 17th May of 2020 with the emphasis of providing positive development that is targeted to reducing the poverty rate in our society and to provide Programmes that are geared to stimulating and building the economy through self-reliance amongst the women and youths across the Nation.">
     <!-- google fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -140,10 +149,32 @@
             </nav>
         </div>
         <div class="mobile-menu__backdrop"></div>
-        <!-- ==== / mobile menu end ==== -->
-        <!-- ==================== Mobile Menu End Here ==================== -->
         
-        <!-- ============================ header area end ================================== -->
+
+
+        @if (!request()->routeIs('home'))
+        <section class="common-banner">
+            <div class="container">
+                <div class="row">
+                    <div class="common-banner__content text-center">
+                        <span class="sub-title"><i class="icon-donation"></i>Start donating poor people</span>
+                        <h2 class="title-animation">@yield('title')</h2>
+
+                        
+                    </div>
+                </div>
+            </div>
+            <div class="banner-bg">
+                <img src="https://charifund.template.wowtheme7.com/assets/images/banner/banner-bg.png" alt="Image">
+            </div>
+            <div class="shape">
+                <img src="{{asset('assets/images/shape.png')}}" alt="Image">
+            </div>
+            <div class="sprade" data-aos="zoom-in" data-aos-duration="1000">
+                <img src="{{asset('assets/images/sprade-base.png')}}" alt="Image" class="base-img">
+            </div>
+        </section>
+        @endif
 
         @yield('content')
 

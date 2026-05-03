@@ -1,7 +1,5 @@
 @extends('layouts.app')
 
-@section('title', 'Flony Foundation | Women and Youth Empowerment in Nigeria')
-
 @section('content')
 
 <!-- ==== banner section start ==== -->

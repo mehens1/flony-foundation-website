@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Flony Foundation | Women and Youth Empowerment in Nigeria')
+@section('title', 'Contact Us')
 
 @section('content')
 

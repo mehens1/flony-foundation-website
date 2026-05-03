@@ -45,8 +45,8 @@
             <div class="col-12 col-md-6 col-xl-3">
                 <div class="footer-two__widget" data-aos="fade-up" data-aos-duration="1000">
                     <div class="footer-two__widget-logo">
-                        <a href="https://charifund.template.wowtheme7.com">
-                    <img src="assets/images/logo-light.png" alt="Image">
+                        <a href="/">
+                    <img src="assets/images/logo.png" alt="logo">
                 </a>
                     </div>
                     <div class="footer-two__widget-content">
