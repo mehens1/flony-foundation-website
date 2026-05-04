@@ -165,7 +165,7 @@
                 </div>
             </div>
             <div class="banner-bg">
-                <img src="https://charifund.template.wowtheme7.com/assets/images/banner/banner-bg.png" alt="Image">
+                <img src="{{asset('assets/images/inner-hero.jpeg')}}" alt="Image">
             </div>
             <div class="shape">
                 <img src="{{asset('assets/images/shape.png')}}" alt="Image">

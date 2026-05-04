@@ -204,7 +204,7 @@
                                     <img src="{{ asset('assets/images/help/thumb-top.png') }}" alt="FLONY outreach support">
                                 </div>
                                 <div class="thumb-lg thumb" data-aos="fade-left" data-aos-duration="1000">
-                                    <img src="{{ asset('assets/images/help/thumb-lg.png') }}" alt="FLONY community empowerment">
+                                    <img src="{{ asset('assets/images/about_hajj_farida_musa_jauro.jpeg') }}" alt="FLONY community empowerment">
                                 </div>
                                 <div class="thumb thumb-bottom">
                                     <img src="{{ asset('assets/images/help/thumb-bottom.png') }}" alt="FLONY foundation service">
